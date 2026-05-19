@@ -80,8 +80,8 @@ st.sidebar.title("🌾 Rice Price Forecasting")
 st.sidebar.markdown("**Author:** Mary Josan S. Gallardo  \n**Course:** BSCS-DS 2C")
 
 uploaded_file = st.sidebar.file_uploader(
-    "Upload 'wfp_food_prices_phl.zip' file", 
-    type=["zip"]
+    "Upload 'wfp_food_prices_phl.csv' file", 
+    type=["csv"]
 )
 
 # Sidebar Navigation Control Room
